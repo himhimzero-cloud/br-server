@@ -1,0 +1,13 @@
+[
+  {
+    "id": 0,
+    "name": "MY SERVER",
+    "color": "FF0000",
+    "status": 1,
+    "online": 1,
+    "maxonline": 1000,
+    "url": "188.127.241.74",
+    "port": 4360,
+    "x2": true
+  }
+]
